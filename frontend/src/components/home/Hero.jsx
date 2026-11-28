@@ -12,8 +12,8 @@ export default function Hero() {
                   </div>
 
                   <h1>
-                      La cabina portátil con
-                      <span className="grad-purple">IA</span> que crea videojuegos
+                      La cabina portátil con 
+                      <span className="grad-purple">IA</span> que crea videojuegos 
                       <span className="grad-lime">únicos</span> para ti
                   </h1>
 
